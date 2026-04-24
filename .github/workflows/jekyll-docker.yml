@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crypto Cafe | Elite Experience</title>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <style>
+        :root { --gold: #d4af37; --dark: #0f0f0f; --glass: rgba(255, 255, 255, 0.05); }
+        body { background: var(--dark); color: white; font-family: 'Segoe UI', sans-serif; margin: 0; overflow-x: hidden; }
+        
+        .hero { 
+            height: 70vh; background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)), url('https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1350&q=80');
+            background-size: cover; background-attachment: fixed; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center;
+        }
+
+        .hero h1 { font-size: 3.5rem; color: var(--gold); letter-spacing: 5px; margin: 0; text-transform: uppercase; }
+        .container { max-width: 800px; margin: -100px auto 50px; padding: 20px; }
+
+        .luxury-card { 
+            background: var(--glass); backdrop-filter: blur(15px); border: 1px solid rgba(255,255,255,0.1);
+            padding: 40px; border-radius: 30px; margin-bottom: 30px; transition: 0.4s;
+        }
+        .luxury-card:hover { border-color: var(--gold); transform: translateY(-5px); }
+
+        .menu-item { display: flex; justify-content: space-between; padding: 15px 0; border-bottom: 1px solid rgba(212,175,55,0.2); }
+        .menu-item h3 { margin: 0; color: var(--gold); }
+
+        .vip-box { background: var(--gold); color: var(--dark); padding: 40px; border-radius: 30px; text-align: center; }
+        input { width: 100%; max-width: 400px; padding: 15px; margin: 10px 0; border-radius: 50px; border: none; font-size: 1rem; text-align: center; box-shadow: 0 4px 10px rgba(0,0,0,0.2); }
+        .btn-black { background: var(--dark); color: var(--gold); padding: 15px 50px; border: none; border-radius: 50px; font-weight: bold; cursor: pointer; text-transform: uppercase; margin-top: 15px; transition: 0.3s; }
+        .btn-black:hover { letter-spacing: 2px; }
+
+        .review { border-left: 3px solid var(--gold); padding-left: 20px; margin: 25px 0; font-style: italic; }
+    </style>
+</head>
+<body>
+
+<div class="hero">
+    <h1 data-aos="zoom-in">Crypto Cafe</h1>
+    <p data-aos="fade-up" data-aos-delay="200">⭐ 5.0 Rated | Bululawang, Indonesia</p>
+</div>
+
+<div class="container">
+    <div class="luxury-card" data-aos="fade-up">
+        <h2 style="color: var(--gold); text-align: center;">Elite Digital Menu</h2>
+        <div class="menu-item"><h3>☕ Iced Americano</h3><span>Freshly Ground</span></div>
+        <div class="menu-item"><h3>☕ Vietnamese Drip</h3><span>Traditional</span></div>
+        <div class="menu-item)<h3>🌭 Signature Hot Dogs</h3><span>Gourmet Style</span></div>
+        <div class="menu-item"><h3>🍜 Indomie Special</h3><span>Delicious</span></div>
+    </div>
+
+    <div class="luxury-card" data-aos="fade-right">
+        <h2 style="color: var(--gold);">Guest Experiences</h2>
+        <div class="review">"Small but cozy, coffee is great and freshly ground when you order!" - <strong>Fhery</strong></div>
+        <div class="review">"The hot dog is delicious... Milo is different from other places!" - <strong>Elok</strong></div>
+    </div>
+
+    <div class="vip-box" data-aos="flip-up">
+        <h2>Join Our VIP Club</h2>
+        <p>Enter your phone to receive an exclusive 10% discount!</p>
+        <form action="https://formspree.io/f/YOUR_ID_HERE" method="POST">
+            <input type="text" name="name" placeholder="Your Name" required><br>
+            <input type="text" name="phone" placeholder="WhatsApp Number" required><br>
+            <button type="submit" class="btn-black">Get My Discount Code</button>
+        </form>
+    </div>
+</div>
+
+<footer style="text-align: center; padding: 40px; opacity: 0.5; font-size: 0.8rem;">
+    📍 Jl. Perum Bululawang Permai Blok D-18, Malang<br>
+    © 2026 Crypto Cafe | Created for Excellence
+</footer>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script> AOS.init({ duration: 1000, once: true }); </script>
+
+</body>
+</html>
